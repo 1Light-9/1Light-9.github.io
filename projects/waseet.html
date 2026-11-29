@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waseet Complaint and Request Management System | Albaraa Alhejaili</title>
+<meta name="description" content="Team graduation project: complaint submission, assignment, tracking, and SLA monitoring in one web app.">
+<meta property="og:title" content="Waseet Complaint and Request Management System | Albaraa Alhejaili">
+<meta property="og:description" content="Team graduation project: complaint submission, assignment, tracking, and SLA monitoring in one web app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1light-9.github.io/projects/waseet.html">
+<link rel="canonical" href="https://1light-9.github.io/projects/waseet.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:wght@600&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Albaraa Alhejaili</a>
+<nav aria-label="Main"><ul>
+<li><a href="../index.html#about">About</a></li>
+<li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap">
+<p class="crumb"><a href="../index.html#projects">Projects</a> / Waseet</p>
+<h1>Waseet: Complaint and Request Management System</h1>
+<p>A web application that brings complaint submission, assignment, status tracking, and service-level monitoring into one place. Built by a team as our Management Information Systems graduation project at Taibah University.</p>
+<dl class="meta"><div><dt>Type</dt><dd>Team graduation project</dd></div><div><dt>University</dt><dd>Taibah University, College of Business Administration</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>My role</dt><dd>Application code, web interface, user roles and permissions, documentation</dd></div></dl>
+<ul class="tags" aria-label="Technologies"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>FastAPI</li><li>PostgreSQL</li><li>JWT</li><li>Docker</li></ul>
+
+<section>
+<h2>Overview</h2>
+<p>In many organizations, complaints and service requests arrive through scattered channels and are hard to track. Waseet puts them in one system. A requester submits a complaint, it is assigned to the right department and agent, its status is tracked, and managers can monitor whether it is handled within the target time (SLA).</p>
+<p>The system has five kinds of users: requester, agent, department manager, administrator, and an optional AI assistant that helps with support.</p>
+</section>
+
+<section>
+<h2>Objective</h2>
+<p>Replace untracked complaint handling with one workflow that is visible to everyone involved, and give each user only the functions they need.</p>
+</section>
+
+<section>
+<h2>My contribution</h2>
+<p>This was a group project, and the repository contains the work of the whole team. My part was:</p>
+<ul class="plain">
+<li><strong>Application code.</strong> I worked on parts of the application code with my teammates.</li>
+<li><strong>Web interface.</strong> I worked on the design and implementation of the interface screens that users see in the browser.</li>
+<li><strong>Roles and permissions.</strong> I worked on how access differs by user role, so a requester, an agent, a manager, and an administrator each see and do different things.</li>
+<li><strong>Documentation.</strong> I wrote and organized project documentation and parts of the graduation report.</li>
+</ul>
+</section>
+
+<section>
+<h2>How it is built</h2>
+<p>This is the team's stack, as documented in the repository.</p>
+<ul class="plain">
+<li><strong>Frontend:</strong> Next.js, React, TypeScript, Tailwind CSS, Recharts for dashboards and charts.</li>
+<li><strong>Backend:</strong> Python with FastAPI, SQLAlchemy, and Alembic for database migrations.</li>
+<li><strong>Data:</strong> PostgreSQL, with pgvector in the container setup for the optional AI assistant.</li>
+<li><strong>Security:</strong> JWT authentication with role and permission checks on the server.</li>
+<li><strong>Setup:</strong> Docker Compose configuration and written setup instructions.</li>
+</ul>
+</section>
+
+<section>
+<h2>Screenshots</h2>
+<figure class="shot">
+<img src="../assets/img/waseet/request-form.png" alt="Waseet request submission screen" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/waseet/request-form.png</code> and it will appear here.</div>
+<figcaption>Submitting a complaint or request.</figcaption>
+</figure>
+<figure class="shot">
+<img src="../assets/img/waseet/role-dashboard.png" alt="Waseet dashboard for a user role" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/waseet/role-dashboard.png</code> and it will appear here.</div>
+<figcaption>A role-specific dashboard.</figcaption>
+</figure>
+<figure class="shot">
+<img src="../assets/img/waseet/sla-view.png" alt="Waseet SLA monitoring view" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/waseet/sla-view.png</code> and it will appear here.</div>
+<figcaption>Service-level monitoring.</figcaption>
+</figure>
+<figure class="shot">
+<img src="../assets/img/waseet/permissions.png" alt="Waseet administration or permissions screen" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/waseet/permissions.png</code> and it will appear here.</div>
+<figcaption>Administration and permissions.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Source code</h2>
+<p>The full team repository, including setup instructions: <a href="https://github.com/1Light-9/waseet-complaint-management" rel="noopener">github.com/1Light-9/waseet-complaint-management</a></p>
+<div class="note"><p>Waseet is an academic project. It is not deployed as a live service and has no public demo.</p></div>
+</section>
+<div class="next"><a href="sdaia-dashboard.html">Previous: SDAIA Dashboard</a><a href="rag-assistant.html">Next: Bilingual RAG Support Assistant</a></div>
+</div>
+
+</main>
+<footer><div class="wrap">
+<span>Albaraa Faleh Alhejaili · Medina, Saudi Arabia</span>
+<span><a href="https://www.linkedin.com/in/albaraa-alhejaili-248643415/" rel="noopener">LinkedIn</a> · <a href="https://github.com/1Light-9" rel="noopener">GitHub</a> · <a href="mailto:albaraa.faleh.sa@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>
