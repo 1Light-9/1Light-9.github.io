@@ -1,21 +1,17 @@
-# Albaraa Alhejaili: Portfolio
+# Screenshots to add
 
-Static portfolio site (HTML, CSS). No build step and no dependencies.
+Save each image with exactly this name. The site shows it automatically; until then the page shows a labeled placeholder.
 
-Live URL once published: https://1light-9.github.io/
+| File | What it should show |
+|---|---|
+| dashboard/overview.png | Full Power BI report page (aggregate view only, no individual applicants) |
+| dashboard/filtered.png | The same report with one filter applied |
+| rag/workflow.png | n8n canvas with the whole workflow visible |
+| rag/chat-arabic.png | Chat window: Arabic question and answer |
+| rag/chat-english.png | Chat window: English question and answer |
+| waseet/request-form.png | Complaint or request submission screen |
+| waseet/role-dashboard.png | A role-specific dashboard |
+| waseet/sla-view.png | SLA monitoring view |
+| waseet/permissions.png | Administration or permissions screen |
 
-## Structure
-- `index.html`: home, projects list, about, contact
-- `projects/`: one page per project (SDAIA dashboard, Waseet, Bilingual RAG assistant)
-- `assets/css/style.css`: all styling (light and dark mode)
-- `assets/img/`: screenshots; see `assets/img/README.md` for exact file names
-- `assets/Albaraa_Alhejaili_CV.pdf`: CV linked from the home page
-
-## Publish on GitHub Pages
-1. Create a public repository named exactly `1Light-9.github.io` on your account.
-2. Upload the contents of this folder to the repository root (`index.html` must be at the top level).
-3. Settings > Pages > Source: Deploy from a branch > Branch: `main`, folder `/ (root)` > Save.
-4. After about a minute the site is live at https://1light-9.github.io/.
-
-## Add screenshots
-Repository > `assets/img/<folder>` > Add file > Upload files, using the exact names in `assets/img/README.md`. The placeholders disappear automatically.
+Use PNG, about 1600 px wide. Do not include personal data. Waseet: use demo data only.
