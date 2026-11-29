@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilingual RAG Support Assistant | Albaraa Alhejaili</title>
+<meta name="description" content="Arabic and English IT-support chatbot built with n8n and OpenAI that answers from a document knowledge base.">
+<meta property="og:title" content="Bilingual RAG Support Assistant | Albaraa Alhejaili">
+<meta property="og:description" content="Arabic and English IT-support chatbot built with n8n and OpenAI that answers from a document knowledge base.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://1light-9.github.io/projects/rag-assistant.html">
+<link rel="canonical" href="https://1light-9.github.io/projects/rag-assistant.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:wght@600&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Albaraa Alhejaili</a>
+<nav aria-label="Main"><ul>
+<li><a href="../index.html#about">About</a></li>
+<li><a href="../index.html#projects" aria-current="page">Projects</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap">
+<p class="crumb"><a href="../index.html#projects">Projects</a> / Bilingual RAG Support Assistant</p>
+<h1>Bilingual RAG Support Assistant</h1>
+<p>An IT-support chatbot for company employees that answers in Arabic or English, and looks up the answer in a knowledge base of support documents before it replies.</p>
+<dl class="meta"><div><dt>Type</dt><dd>Individual project</dd></div><div><dt>Context</dt><dd>Built during an SDAIA Academy AI training program</dd></div><div><dt>Status</dt><dd>Working prototype, not deployed in an organization</dd></div><div><dt>My role</dt><dd>Designed, built, and tested the workflow</dd></div></dl>
+<ul class="tags" aria-label="Technologies"><li>n8n</li><li>OpenAI API</li><li>RAG</li><li>Embeddings</li><li>Vector store</li><li>AI agent</li><li>GitHub</li></ul>
+
+<section>
+<h2>Overview</h2>
+<p>Employees ask IT the same questions again and again: password resets, email problems, VPN, software requests. This assistant answers those questions from an approved support guide instead of from the AI model's general knowledge. That approach is called retrieval-augmented generation, or RAG: the assistant first retrieves the relevant passages, then writes the answer from them.</p>
+</section>
+
+<section>
+<h2>Objective</h2>
+<ul class="plain">
+<li>Answer IT-support questions in Arabic and in English, in the language the employee used.</li>
+<li>Base answers on the support documents, and say so when the documents do not cover a question, rather than inventing a procedure.</li>
+<li>Remember the earlier messages in a conversation, so follow-up questions make sense.</li>
+</ul>
+</section>
+
+<section>
+<h2>How it works</h2>
+<svg class="diagram" viewBox="0 0 760 320" role="img" aria-labelledby="dt dd">
+<title id="dt">How the RAG assistant works</title>
+<desc id="dd">Top row: IT guides are uploaded, split into text chunks, turned into embeddings, and stored in a vector store. Bottom row: a chat message goes to an AI agent that uses a chat model, conversation memory, and a vector store search, then replies in the user's language.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>
+<text class="lane" x="10" y="22">1. Prepare the knowledge base (run once per document set)</text>
+<rect class="b" x="10" y="36" width="170" height="58" rx="6"/><text x="95" y="62" text-anchor="middle">Upload IT guides</text><text x="95" y="80" text-anchor="middle">Arabic and English</text>
+<rect class="b" x="200" y="36" width="170" height="58" rx="6"/><text x="285" y="62" text-anchor="middle">Read and split</text><text x="285" y="80" text-anchor="middle">the text</text>
+<rect class="b" x="390" y="36" width="170" height="58" rx="6"/><text x="475" y="62" text-anchor="middle">Create</text><text x="475" y="80" text-anchor="middle">embeddings</text>
+<rect class="k" x="580" y="36" width="170" height="58" rx="6"/><text x="665" y="62" text-anchor="middle">Store in the</text><text x="665" y="80" text-anchor="middle">vector store</text>
+<line x1="180" y1="65" x2="198" y2="65" marker-end="url(#ar)"/><line x1="370" y1="65" x2="388" y2="65" marker-end="url(#ar)"/><line x1="560" y1="65" x2="578" y2="65" marker-end="url(#ar)"/>
+<text class="lane" x="10" y="140">2. Answer a question (every chat message)</text>
+<rect class="b" x="10" y="154" width="170" height="58" rx="6"/><text x="95" y="180" text-anchor="middle">Employee sends</text><text x="95" y="198" text-anchor="middle">a chat message</text>
+<rect class="k" x="290" y="154" width="180" height="58" rx="6"/><text x="380" y="180" text-anchor="middle">AI agent</text><text x="380" y="198" text-anchor="middle">decides what to look up</text>
+<rect class="b" x="580" y="154" width="170" height="58" rx="6"/><text x="665" y="180" text-anchor="middle">Reply in the</text><text x="665" y="198" text-anchor="middle">user's language</text>
+<line x1="180" y1="183" x2="288" y2="183" marker-end="url(#ar)"/><line x1="470" y1="183" x2="578" y2="183" marker-end="url(#ar)"/>
+<rect class="b" x="110" y="262" width="170" height="44" rx="6"/><text x="195" y="289" text-anchor="middle">Chat model</text>
+<rect class="b" x="295" y="262" width="170" height="44" rx="6"/><text x="380" y="289" text-anchor="middle">Conversation memory</text>
+<rect class="b" x="480" y="262" width="190" height="44" rx="6"/><text x="575" y="289" text-anchor="middle">Vector store search</text>
+<line x1="195" y1="262" x2="340" y2="213"/><line x1="380" y1="262" x2="380" y2="213"/><line x1="575" y1="262" x2="420" y2="213"/>
+</svg>
+<p>Both parts live in one n8n workflow of ten nodes.</p>
+<ul class="plain">
+<li><strong>Knowledge base.</strong> An upload form accepts the Arabic and English IT support guides. The text is read, split into chunks, converted into embeddings with an OpenAI embedding model, and saved in a vector store.</li>
+<li><strong>Chat.</strong> A chat trigger passes each message to an AI agent. The agent has a chat model, conversation memory, and a tool that searches the vector store. It uses its own embedding step to turn the question into a comparable form.</li>
+<li><strong>Behavior rules.</strong> The agent's instructions tell it to search the knowledge base first, answer in the user's language, use only what it retrieved, and say clearly when the information is not available.</li>
+</ul>
+</section>
+
+<section>
+<h2>My contribution</h2>
+<ul class="plain">
+<li>Built the whole workflow in n8n and connected its parts.</li>
+<li>Prepared the ingestion path for Arabic and English documents.</li>
+<li>Configured the agent, its memory, and its retrieval tool, and wrote its instructions.</li>
+<li>Tested it with Arabic and English questions on password lockouts, VPN from home, and unexpected multi-factor authentication requests, and set up a standalone chat page for testing.</li>
+<li>Published the workflow and documentation on GitHub.</li>
+</ul>
+</section>
+
+<section>
+<h2>Screenshots</h2>
+<figure class="shot">
+<img src="../assets/img/rag/workflow.png" alt="The n8n workflow showing the ingestion path and the AI agent path" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/rag/workflow.png</code> and it will appear here.</div>
+<figcaption>The n8n workflow: knowledge-base ingestion and the AI agent.</figcaption>
+</figure>
+<figure class="shot">
+<img src="../assets/img/rag/chat-arabic.png" alt="Chat window with an Arabic question and the assistant&#x27;s Arabic answer" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/rag/chat-arabic.png</code> and it will appear here.</div>
+<figcaption>A question in Arabic and the answer.</figcaption>
+</figure>
+<figure class="shot">
+<img src="../assets/img/rag/chat-english.png" alt="Chat window with an English question about VPN and the assistant&#x27;s English answer" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/rag/chat-english.png</code> and it will appear here.</div>
+<figcaption>A question in English and the answer.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Limits</h2>
+<ul class="plain">
+<li>It is a prototype. It has not been used in a company, and I have not measured its accuracy.</li>
+<li>The vector store keeps data in memory, so the documents must be uploaded again if the n8n instance restarts.</li>
+<li>Testing was manual. There is no automated evaluation of answer quality.</li>
+<li>The support documents are not published in the repository.</li>
+</ul>
+</section>
+
+<section>
+<h2>Source code</h2>
+<p>Workflow file and README: <a href="https://github.com/1Light-9/Bilingual-RAG-Support-Assistant" rel="noopener">github.com/1Light-9/Bilingual-RAG-Support-Assistant</a></p>
+<p>To run it, import the JSON file into n8n, add your own OpenAI credential, and upload your support documents through the form.</p>
+</section>
+<div class="next"><a href="waseet.html">Previous: Waseet</a><span></span></div>
+</div>
+
+</main>
+<footer><div class="wrap">
+<span>Albaraa Faleh Alhejaili · Medina, Saudi Arabia</span>
+<span><a href="https://www.linkedin.com/in/albaraa-alhejaili-248643415/" rel="noopener">LinkedIn</a> · <a href="https://github.com/1Light-9" rel="noopener">GitHub</a> · <a href="mailto:albaraa.faleh.sa@gmail.com">Email</a></span>
+</div></footer>
+</body>
+</html>
