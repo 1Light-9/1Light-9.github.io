@@ -46,9 +46,9 @@
 <section>
 <h2>My contribution</h2>
 <ul class="plain">
-<li>Cleaned and standardized roughly 3,000 applicant records in Excel and Power Query, including university names, specialization names, and GPA values.</li>
+<li>Cleaned and standardized 2,939 applicant records in Excel and Power Query, including university names, specialization names, and GPA values.</li>
 <li>Handled GPA values given on different scales (for example out of 4, 5, and 100) by converting them to a common percentage for comparison. Missing GPA values were kept empty so they would not pull averages down.</li>
-<li>Built the report in Power BI: summary cards, charts of the applicant distribution, and interactive filters with a button to clear them.</li>
+<li>Built the report in Power BI: four summary cards, bar charts of applicants by university and by specialization, a chart of applicants by GPA scale, three filters (university, specialization, GPA scale), and a button that clears all filters.</li>
 <li>Wrote the measures behind the cards and averages in DAX.</li>
 <li>Presented the dashboard to my manager and redesigned the layout and visuals based on the feedback.</li>
 </ul>
@@ -62,22 +62,31 @@
 <li><strong>Build.</strong> Create cards, charts, and filters in Power BI on a single report page.</li>
 <li><strong>Review and refine.</strong> Present, collect feedback, and improve the design.</li>
 </ol>
-<p>Cards show the total number of applicants, universities, and specializations, and the average GPA.</p>
+<p>The four cards show the number of applicants, universities, and specializations, and the average GPA. They update with every filter.</p>
 </section>
 
 <section>
 <h2>Screenshots</h2>
 <div class="note"><p>These show aggregate views only. No individual applicant is identified, and the source data is not published because it belongs to SDAIA.</p></div>
 <figure class="shot">
-<img src="../assets/img/dashboard/overview.png" alt="Power BI dashboard overview showing summary cards, charts, and filters" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
-<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/overview.png</code> and it will appear here.</div>
-<figcaption>Dashboard overview: summary cards, distribution charts, and filters.</figcaption>
+<a href="../assets/img/dashboard/overview.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/img/dashboard/overview.webp" alt="Power BI dashboard overview: four summary cards, bar charts by university and specialization, and a GPA scale chart" width="1456" height="817" loading="lazy" onerror="this.parentElement.parentElement.classList.add('missing');this.parentElement.remove()"></a>
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/overview.webp</code> and it will appear here.</div>
+<figcaption>Full report with no filter applied: 2,939 records, 104 universities, 231 specializations, and an average GPA of 84.73% after conversion to a common percentage.</figcaption>
 </figure>
-<figure class="shot">
-<img src="../assets/img/dashboard/filtered.png" alt="Power BI dashboard after a university filter was applied" loading="lazy" onerror="this.parentElement.classList.add('missing');this.remove()">
-<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/filtered.png</code> and it will appear here.</div>
-<figcaption>The same report after one filter is applied.</figcaption>
-</figure>
+<h3>Filters in use</h3>
+<div class="gallery"><figure class="shot">
+<a href="../assets/img/dashboard/filter-specialization.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/img/dashboard/filter-specialization.webp" alt="Dashboard filtered to the Artificial Intelligence specialization" width="1530" height="855" loading="lazy" onerror="this.parentElement.parentElement.classList.add('missing');this.parentElement.remove()"></a>
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/filter-specialization.webp</code> and it will appear here.</div>
+<figcaption>Specialization filter set to Artificial Intelligence: 60 applicants from 18 universities, split between GPA scales 5 and 4.</figcaption>
+</figure><figure class="shot">
+<a href="../assets/img/dashboard/filter-gpa-scale.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/img/dashboard/filter-gpa-scale.webp" alt="Dashboard filtered to Artificial Intelligence and GPA scale 4" width="1537" height="851" loading="lazy" onerror="this.parentElement.parentElement.classList.add('missing');this.parentElement.remove()"></a>
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/filter-gpa-scale.webp</code> and it will appear here.</div>
+<figcaption>Specialization and GPA scale combined: 29 applicants from 6 universities.</figcaption>
+</figure><figure class="shot">
+<a href="../assets/img/dashboard/filter-university.webp" target="_blank" rel="noopener" title="Open full size"><img src="../assets/img/dashboard/filter-university.webp" alt="Dashboard filtered to one university and one specialization" width="1534" height="851" loading="lazy" onerror="this.parentElement.parentElement.classList.add('missing');this.parentElement.remove()"></a>
+<div class="ph">Screenshot not added yet. Save the image as <code>assets/img/dashboard/filter-university.webp</code> and it will appear here.</div>
+<figcaption>One university and one specialization selected: 6 applicants.</figcaption>
+</figure></div>
 </section>
 
 <section>

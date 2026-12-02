@@ -71,3 +71,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .next{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 3rem}
 @media (min-width:48rem){.index a{grid-template-columns:19rem 1fr;gap:0 2rem}.index .s{grid-column:2}}
 @media print{header.site,.actions{display:none}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem;margin:1rem 0}
+.gallery figure.shot{margin:0}
+figure.shot a{display:block}
+figure.missing a{display:none}
+h3{margin-top:1.75rem}
