@@ -57,7 +57,7 @@ figure.shot figcaption{font-size:.9rem;color:var(--muted);margin-top:.5rem}
 .ph{display:none;border:2px dashed var(--warn);background:var(--warn-bg);color:var(--warn);border-radius:6px;padding:1.5rem 1rem;font-size:.95rem}
 figure.missing .ph{display:block}
 .ph code{font-size:.9em}
-.note{border-left:3px solid var(--warn);background:var(--warn-bg);padding:.75rem 1rem;border-radius:0 6px 6px 0;max-width:42rem;margin:1rem 0}
+.note{border-left:3px solid var(--accent);background:var(--accent-soft);padding:.75rem 1rem;border-radius:0 6px 6px 0;max-width:42rem;margin:1rem 0}
 .note p{margin:0;font-size:.97rem}
 .diagram{width:100%;height:auto;margin:1rem 0;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 .diagram text{font-family:var(--sans);font-size:14px;fill:var(--ink)}
